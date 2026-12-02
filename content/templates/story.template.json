@@ -1,0 +1,53 @@
+{
+  "id": "your-story-id",
+  "version": "1.0.0",
+  "title": "동화 제목",
+  "introduction": "어린이에게 보여 줄 한두 문장 소개",
+  "originalSource": "원전·판본 출처",
+  "adaptationNotes": "각색 범위와 창작 내용을 기록합니다.",
+  "contentStatus": "draft",
+  "targetGrades": [1, 2, 3],
+  "recommendedLevel": "새싹길",
+  "estimatedMinutes": 8,
+  "startSceneId": "scene-start",
+  "scenes": [
+    {
+      "id": "scene-start",
+      "type": "narration",
+      "title": "첫 장면",
+      "paragraphs": ["검토를 마친 본문을 여기에 입력합니다."],
+      "assetId": "scene-start",
+      "nextSceneId": "scene-choice"
+    },
+    {
+      "id": "scene-choice",
+      "type": "branch",
+      "title": "선택 장면",
+      "paragraphs": ["선택이 필요한 상황을 설명합니다."],
+      "assetId": "scene-choice",
+      "branch": {
+        "prompt": "어떻게 하면 좋을까요?",
+        "choices": [
+          { "id": "choice-one", "label": "첫 번째 선택", "targetSceneId": "ending-one" },
+          { "id": "choice-two", "label": "두 번째 선택", "targetSceneId": "ending-two" }
+        ]
+      }
+    },
+    {
+      "id": "ending-one",
+      "type": "ending",
+      "title": "첫 번째 결말",
+      "paragraphs": ["검토를 마친 결말을 입력합니다."],
+      "assetId": "ending-one",
+      "endingKind": "original"
+    },
+    {
+      "id": "ending-two",
+      "type": "ending",
+      "title": "두 번째 결말",
+      "paragraphs": ["검토를 마친 결말을 입력합니다."],
+      "assetId": "ending-two",
+      "endingKind": "creative"
+    }
+  ]
+}

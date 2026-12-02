@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" role="img" aria-label="숲길을 달리는 토끼와 천천히 걷는 거북이">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f4d993"/><stop offset="1" stop-color="#f8e9bc"/></linearGradient>
+    <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#8fa96b"/><stop offset="1" stop-color="#557d5a"/></linearGradient>
+  </defs>
+  <rect width="420" height="520" rx="22" fill="url(#sky)"/>
+  <circle cx="323" cy="97" r="42" fill="#fff4c4"/>
+  <path d="M0 288q94-90 184 0 105-115 236-4v236H0Z" fill="#b9c88b"/>
+  <path d="M0 370q101-103 201 0 104-90 219-8v158H0Z" fill="url(#hill)"/>
+  <path d="M0 448q135-94 420-24v96H0Z" fill="#d5b178"/>
+  <g transform="translate(66 212)">
+    <ellipse cx="86" cy="120" rx="69" ry="49" fill="#d68b63" stroke="#84533f" stroke-width="7"/>
+    <ellipse cx="144" cy="73" rx="41" ry="35" fill="#e5a77c" stroke="#84533f" stroke-width="7"/>
+    <ellipse cx="132" cy="30" rx="13" ry="42" transform="rotate(-18 132 30)" fill="#eab9a0" stroke="#84533f" stroke-width="7"/>
+    <ellipse cx="164" cy="28" rx="13" ry="40" transform="rotate(14 164 28)" fill="#eab9a0" stroke="#84533f" stroke-width="7"/>
+    <circle cx="157" cy="69" r="5" fill="#3e3540"/><circle cx="180" cy="84" r="5" fill="#a64f58"/>
+    <path d="M50 151q-24 30-18 43m90-23q20 21 37 18" fill="none" stroke="#84533f" stroke-width="13" stroke-linecap="round"/>
+    <path d="m14 100-28-17m30 49-35 1" stroke="#fff4dc" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(248 325)">
+    <ellipse cx="74" cy="69" rx="63" ry="48" fill="#7d9b65" stroke="#48654d" stroke-width="7"/>
+    <path d="M31 61q44-61 87 3-7 49-84 37Z" fill="#879955" stroke="#48654d" stroke-width="7"/>
+    <circle cx="127" cy="61" r="28" fill="#94ad70" stroke="#48654d" stroke-width="7"/>
+    <circle cx="135" cy="55" r="5" fill="#3d3940"/><path d="M126 76q12 9 21-1" fill="none" stroke="#4f6549" stroke-width="5" stroke-linecap="round"/>
+    <path d="M37 103v17m68-14v14" stroke="#48654d" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g fill="#fff8de"><path d="m58 83 6 13 14 1-11 9 3 14-12-8-12 8 3-14-11-9 14-1z"/><circle cx="250" cy="106" r="5"/><circle cx="191" cy="157" r="4"/></g>
+</svg>

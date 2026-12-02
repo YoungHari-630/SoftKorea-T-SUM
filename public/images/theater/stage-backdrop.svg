@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1000" role="img" aria-label="따뜻한 조명이 비치는 종이 극장 무대">
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1"><stop stop-color="#382a3b"/><stop offset=".52" stop-color="#69504b"/><stop offset="1" stop-color="#362938"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffe8a4" stop-opacity=".92"/><stop offset="1" stop-color="#f3c56e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#8b604a"/><stop offset="1" stop-color="#402d38"/></linearGradient>
+  </defs>
+  <rect width="1440" height="1000" fill="url(#wall)"/>
+  <ellipse cx="720" cy="535" rx="660" ry="490" fill="url(#glow)" opacity=".64"/>
+  <path d="M0 720 Q720 620 1440 720 V1000 H0Z" fill="url(#floor)"/>
+  <path d="M90 748 Q720 655 1350 748" fill="none" stroke="#d3a475" stroke-opacity=".5" stroke-width="8"/>
+  <g fill="#ffe7a7" opacity=".82"><circle cx="290" cy="176" r="5"/><circle cx="1120" cy="205" r="4"/><circle cx="1060" cy="328" r="3"/><circle cx="382" cy="340" r="3"/><path d="m716 142 6 14 15 1-12 9 4 15-13-9-13 9 4-15-12-9 15-1z"/></g>
+  <g fill="#f5d796" opacity=".28"><path d="M160 635h112v118H160z"/><path d="M1165 635h112v118h-112z"/><path d="M314 690h82v66h-82z"/><path d="M1044 690h82v66h-82z"/></g>
+</svg>

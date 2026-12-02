@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380" role="img" aria-label="눈과 미소가 있는 작은 종이 대본 캐릭터">
+  <defs>
+    <linearGradient id="paper" x2=".8" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#f1dfba"/></linearGradient>
+    <linearGradient id="cover" x2="1" y2="1"><stop stop-color="#d77768"/><stop offset="1" stop-color="#9d4058"/></linearGradient>
+  </defs>
+  <ellipse cx="185" cy="350" rx="115" ry="18" fill="#231828" opacity=".2"/>
+  <path d="M84 51Q84 32 105 32h151q21 0 21 21v228q0 22-21 22H105q-21 0-21-22Z" fill="url(#cover)" stroke="#74354a" stroke-width="8"/>
+  <path d="M111 56h125q18 0 18 18v179q0 17-18 17H111q-14 0-14-17V74q0-18 14-18Z" fill="url(#paper)" stroke="#e2c99b" stroke-width="4"/>
+  <path d="M235 56v26q0 13 19 13h0" fill="#e8d2a8"/>
+  <path d="M115 98h107M115 117h83M115 222h104M115 241h76" stroke="#cbb98f" stroke-width="5" stroke-linecap="round" opacity=".75"/>
+  <path d="M143 161q0-13 11-13t11 13m31 0q0-13 11-13t11 13" fill="none" stroke="#46354b" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="158" cy="168" r="4" fill="#46354b"/><circle cx="208" cy="168" r="4" fill="#46354b"/>
+  <path d="M164 188q20 19 39-1" fill="none" stroke="#a94b5b" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="134" cy="188" rx="12" ry="7" fill="#e99e8b" opacity=".62"/><ellipse cx="232" cy="188" rx="12" ry="7" fill="#e99e8b" opacity=".62"/>
+  <path d="M73 169q-30-8-38 16m250-12q29-8 39 16" fill="none" stroke="#f1dfba" stroke-width="14" stroke-linecap="round"/>
+  <path d="M132 304q-9 26-22 34m104-34q9 26 22 34" fill="none" stroke="#70425a" stroke-width="13" stroke-linecap="round"/>
+  <path d="m278 42 15 8-16 2" fill="#f5d786"/>
+</svg>

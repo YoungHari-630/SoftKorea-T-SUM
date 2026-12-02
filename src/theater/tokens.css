@@ -1,0 +1,109 @@
+:root {
+  /* 임시 팔레트. 공간 색상은 같은 역할의 토큰을 덮어쓴다. */
+  --sk-paper: #fff6e3;
+  --sk-paper-light: #fffefa;
+  --sk-page: #fdf3df;
+  --sk-ink: #38272b;
+  --sk-muted: #604c46;
+  --sk-edge: #dcb88f;
+  --sk-night: #231924;
+  --sk-night-light: #392733;
+  --sk-velvet: #ed9291;
+  --sk-velvet-deep: #ce696f;
+  --sk-gold: #f2cb6e;
+  --sk-gold-dark: #785317;
+  --sk-gold-light: #fff1bd;
+  --sk-wood: #ffe3ad;
+  --sk-wood-deep: #ebbb81;
+  --sk-leather: #e8ac8e;
+  --sk-rabbit: #ffd5e4;
+  --sk-rabbit-shade: #d886a6;
+  --sk-focus: #285881;
+  --sk-blush: #fbdde8;
+  --sk-sky: #c9eaf7;
+  --sk-sky-deep: #8dcbdc;
+  --sk-leaf: #dbeeb0;
+  --sk-leaf-deep: #91c687;
+  --sk-coral: #f3a29a;
+  --sk-coral-light: #ffe0d5;
+  --sk-accent-ink: #713b41;
+  --sk-scrim: #5035266e;
+  --sk-focus-dark: #ffd988;
+  --sk-success: #365744;
+  --sk-success-bg: #e6f0de;
+  --sk-error: #833349;
+  --sk-error-bg: #fae4e8;
+  --sk-theme-surface: var(--sk-paper);
+  --sk-theme-accent: var(--sk-accent-ink);
+  --sk-theme-action: var(--sk-coral-light);
+  --sk-theme-action-edge: var(--sk-coral);
+  --sk-theme-ink: var(--sk-ink);
+
+  --sk-font: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", system-ui, sans-serif;
+  --sk-font-display: "Batang", "AppleMyungjo", "Noto Serif CJK KR", var(--sk-font);
+  --sk-size-small: .875rem;
+  --sk-size-body: 1rem;
+  --sk-size-option: 1.0625rem;
+  --sk-size-dialogue: 1.1875rem;
+  --sk-size-question: clamp(1.1875rem, 2vw, 1.5rem);
+  --sk-size-heading: clamp(1.5rem, 3vw, 2.25rem);
+  --sk-size-display: clamp(2.4rem, 5.5vw, 4.6rem);
+  --sk-weight-normal: 400;
+  --sk-weight-strong: 700;
+  --sk-weight-display: 800;
+  --sk-leading-tight: 1.18;
+  --sk-leading-body: 1.65;
+  --sk-leading-reading: 1.8;
+
+  --sk-space-1: .25rem;
+  --sk-space-2: .5rem;
+  --sk-space-3: .75rem;
+  --sk-space-4: 1rem;
+  --sk-space-5: 1.5rem;
+  --sk-space-6: 2rem;
+  --sk-space-7: 3rem;
+  --sk-line: 1px;
+  --sk-radius-1: .375rem;
+  --sk-radius-2: .75rem;
+  --sk-radius-3: 1.125rem;
+  --sk-touch: max(44px, 2.75rem);
+  --sk-touch-large: max(52px, 3.25rem);
+  --sk-content: 77rem;
+
+  --sk-material-paper: linear-gradient(145deg, var(--sk-paper-light), var(--sk-theme-surface));
+  --sk-material-wood: repeating-linear-gradient(2deg, #ae6d2f29 0 1px, #fff5 1px 2px, transparent 2px 7px, #ae6d2f1d 7px 8px, transparent 8px 12px), linear-gradient(165deg, var(--sk-wood), var(--sk-wood-deep));
+  --sk-material-leather: radial-gradient(circle at 20% 0, #fff2, transparent 65%), var(--sk-leather);
+  --sk-material-velvet: repeating-linear-gradient(100deg, #fff1, transparent 8%, #0002 16%), linear-gradient(150deg, var(--sk-velvet), var(--sk-velvet-deep));
+  --sk-material-gold: linear-gradient(135deg, var(--sk-gold-light), var(--sk-gold), #d59d49, var(--sk-gold));
+  --sk-shadow-paper: 0 1px 2px #79472d12, 0 7px 14px #9f5a3020;
+  --sk-shadow-raised: 0 4px 0 #ac62524a, 0 10px 16px #9f5a3026;
+  --sk-shadow-stage: 0 14px 28px #a1663f32;
+  --sk-shadow-cutout: 0 4px 0 #66663b29, 0 9px 10px #555d3733;
+  --sk-light: radial-gradient(ellipse at 53% 5%, #fff3bbaa, #ffedb128 52%, transparent 75%);
+  --sk-highlight: inset 0 1px 0 #fff9;
+  --sk-time-press: 110ms;
+  --sk-time-fade: 240ms;
+  --sk-time-space: 640ms;
+  --sk-time-word: 46ms;
+  --sk-ease: cubic-bezier(.2,.65,.24,1);
+  --sk-ease-stage: cubic-bezier(.4,0,.22,1);
+  --sk-z-background: 0;
+  --sk-z-cast: 2;
+  --sk-z-foreground: 4;
+  --sk-z-light: 6;
+  --sk-z-curtain: 8;
+  --sk-z-controls: 12;
+  --sk-z-overlay: 20;
+}
+[data-sk-space="prologue"] { --sk-theme-surface: var(--sk-paper); --sk-theme-action: var(--sk-blush); }
+[data-sk-space="lobby"] { --sk-theme-surface: #ffedd9; --sk-theme-action: var(--sk-coral-light); }
+[data-sk-space="stage"] { --sk-theme-surface: #fff2e6; --sk-theme-action: var(--sk-coral-light); }
+[data-sk-space="practice"] { --sk-theme-surface: #f3f8dd; --sk-theme-accent: #3a5936; --sk-theme-action: var(--sk-leaf); --sk-theme-action-edge: var(--sk-leaf-deep); }
+[data-sk-space="archive"] { --sk-theme-surface: #eaf6fc; --sk-theme-accent: #305568; --sk-theme-action: var(--sk-sky); --sk-theme-action-edge: var(--sk-sky-deep); }
+[data-sk-space="notebook"] { --sk-theme-surface: #fff0f4; --sk-theme-action: var(--sk-blush); --sk-theme-action-edge: var(--sk-rabbit-shade); }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --sk-time-press: 0ms; --sk-time-fade: 0ms; --sk-time-space: 0ms; --sk-time-word: 0ms; }
+}
+[data-sk-motion="reduced"] { --sk-time-press: 0ms; --sk-time-fade: 0ms; --sk-time-space: 0ms; --sk-time-word: 0ms; }
+

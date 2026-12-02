@@ -1,0 +1,38 @@
+[
+  {
+    "assetId": "scene-start",
+    "sceneId": "scene-start",
+    "imagePath": "/images/stories/your-story-id/scene-start.svg",
+    "altText": "첫 장면의 주요 인물과 상황을 설명하는 대체 텍스트",
+    "assetStatus": "temporary",
+    "attribution": "제작자 또는 이용 허가 출처",
+    "audioTracks": []
+  },
+  {
+    "assetId": "scene-choice",
+    "sceneId": "scene-choice",
+    "imagePath": "/images/stories/your-story-id/scene-choice.svg",
+    "altText": "선택 장면의 상황을 설명하는 대체 텍스트",
+    "assetStatus": "temporary",
+    "attribution": "제작자 또는 이용 허가 출처",
+    "audioTracks": []
+  },
+  {
+    "assetId": "ending-one",
+    "sceneId": "ending-one",
+    "imagePath": "/images/stories/your-story-id/ending-one.svg",
+    "altText": "첫 번째 결말 장면을 설명하는 대체 텍스트",
+    "assetStatus": "temporary",
+    "attribution": "제작자 또는 이용 허가 출처",
+    "audioTracks": []
+  },
+  {
+    "assetId": "ending-two",
+    "sceneId": "ending-two",
+    "imagePath": "/images/stories/your-story-id/ending-two.svg",
+    "altText": "두 번째 결말 장면을 설명하는 대체 텍스트",
+    "assetStatus": "temporary",
+    "attribution": "제작자 또는 이용 허가 출처",
+    "audioTracks": []
+  }
+]

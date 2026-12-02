@@ -1,0 +1,83 @@
+[
+  {
+    "assetId": "S01",
+    "sceneId": "S01",
+    "imagePath": "/images/stories/rabbit-and-turtle/s01.svg",
+    "altText": "숲속의 두 친구 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S02",
+    "sceneId": "S02",
+    "imagePath": "/images/stories/rabbit-and-turtle/s02.svg",
+    "altText": "달리기 시합 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S03",
+    "sceneId": "S03",
+    "imagePath": "/images/stories/rabbit-and-turtle/s03.svg",
+    "altText": "경주 시작! 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S04",
+    "sceneId": "S04",
+    "imagePath": "/images/stories/rabbit-and-turtle/s04.svg",
+    "altText": "잠이 든 토끼 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S05",
+    "sceneId": "S05",
+    "imagePath": "/images/stories/rabbit-and-turtle/s05.svg",
+    "altText": "거북이의 고민 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S06-A",
+    "sceneId": "S06-A",
+    "imagePath": "/images/stories/rabbit-and-turtle/s06_a.svg",
+    "altText": "거북이는 계속 걸었어요 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S06-B",
+    "sceneId": "S06-B",
+    "imagePath": "/images/stories/rabbit-and-turtle/s06_b.svg",
+    "altText": "거북이가 토끼를 깨웠어요 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S07-A",
+    "sceneId": "S07-A",
+    "imagePath": "/images/stories/rabbit-and-turtle/s07_a.svg",
+    "altText": "끝까지 노력한 거북이 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  },
+  {
+    "assetId": "S07-B",
+    "sceneId": "S07-B",
+    "imagePath": "/images/stories/rabbit-and-turtle/s07_b.svg",
+    "altText": "함께 도착한 두 친구 장면을 그린 임시 삽화",
+    "assetStatus": "temporary",
+    "attribution": "이 프로젝트에서 생성한 임시 벡터 삽화",
+    "audioTracks": []
+  }
+]

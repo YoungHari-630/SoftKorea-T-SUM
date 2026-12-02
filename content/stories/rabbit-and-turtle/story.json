@@ -1,0 +1,144 @@
+{
+  "id": "rabbit-and-turtle",
+  "version": "2.0.0",
+  "title": "토끼와 거북이",
+  "introduction": "숲속 달리기 시합을 따라 읽고, 거북이의 선택으로 이야기를 이어 가요.",
+  "originalSource": "전승 우화 《토끼와 거북이》",
+  "adaptationNotes": "현대 출판 번역문을 사용하지 않고 쉬운 문장으로 새로 구성했다. B 결말은 창작 결말이다.",
+  "contentStatus": "published",
+  "targetGrades": [
+    1,
+    2,
+    3
+  ],
+  "recommendedLevel": "새싹길",
+  "estimatedMinutes": 8,
+  "startSceneId": "S01",
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "narration",
+      "title": "숲속의 두 친구",
+      "paragraphs": [
+        "토끼는 숲속에서 자신이 누구보다 빨리 달릴 수 있다고 자랑하곤 했어요.",
+        "거북이는 토끼만큼 빠르지는 않았지만, 천천히 걷더라도 끝까지 가려고 노력했어요."
+      ],
+      "assetId": "S01",
+      "nextSceneId": "S02"
+    },
+    {
+      "id": "S02",
+      "type": "narration",
+      "title": "달리기 시합",
+      "paragraphs": [
+        "어느 날 토끼가 거북이에게 말했어요.",
+        "“우리 저 언덕 위의 큰 나무까지 달리기 시합을 하자!”",
+        "토끼가 시합을 제안하자 거북이는 고개를 끄덕였어요.",
+        "두 친구는 출발선 앞에 나란히 섰어요."
+      ],
+      "assetId": "S02",
+      "nextSceneId": "S03"
+    },
+    {
+      "id": "S03",
+      "type": "narration",
+      "title": "경주 시작!",
+      "paragraphs": [
+        "출발 신호가 울렸어요!",
+        "토끼는 쏜살같이 달려 나갔어요.",
+        "거북이는 느렸지만 한 걸음씩 꾸준히 앞으로 나아갔어요."
+      ],
+      "assetId": "S03",
+      "nextSceneId": "S04"
+    },
+    {
+      "id": "S04",
+      "type": "narration",
+      "title": "잠이 든 토끼",
+      "paragraphs": [
+        "토끼는 뒤를 돌아보았지만 거북이가 보이지 않았어요.",
+        "“거북이는 아직 멀리 있을 거야.”",
+        "토끼는 나무 그늘에서 잠깐 쉬기로 했어요.",
+        "그러다가 깊이 잠들고 말았어요."
+      ],
+      "assetId": "S04",
+      "nextSceneId": "S05"
+    },
+    {
+      "id": "S05",
+      "type": "branch",
+      "title": "거북이의 고민",
+      "paragraphs": [
+        "거북이는 쉬지 않고 걸어가다가 나무 그늘에서 잠든 토끼를 발견했어요.",
+        "결승선까지는 얼마 남지 않았어요.",
+        "거북이는 잠시 걸음을 멈추었어요.",
+        "“토끼를 깨울까? 아니면 계속 걸어갈까?”"
+      ],
+      "assetId": "S05",
+      "branch": {
+        "prompt": "거북이는 어떻게 하면 좋을까요?",
+        "choices": [
+          {
+            "id": "keep-going",
+            "label": "토끼를 깨우지 않고 계속 걸어요",
+            "description": "거북이가 자기 힘으로 경주를 마쳐요.",
+            "targetSceneId": "S06-A"
+          },
+          {
+            "id": "wake-friend",
+            "label": "토끼를 깨워 함께 가요",
+            "description": "두 친구가 서로 응원하며 결승선으로 가요.",
+            "targetSceneId": "S06-B"
+          }
+        ]
+      }
+    },
+    {
+      "id": "S06-A",
+      "type": "narration",
+      "title": "거북이는 계속 걸었어요",
+      "paragraphs": [
+        "거북이는 토끼를 깨우지 않고 계속 걸어갔어요.",
+        "마침내 거북이가 먼저 결승선에 도착했어요.",
+        "잠시 뒤 토끼가 잠에서 깨어났지만 경주는 이미 끝난 뒤였어요."
+      ],
+      "assetId": "S06-A",
+      "nextSceneId": "S07-A"
+    },
+    {
+      "id": "S06-B",
+      "type": "narration",
+      "title": "거북이가 토끼를 깨웠어요",
+      "paragraphs": [
+        "거북이는 토끼에게 다가갔어요.",
+        "“토끼야, 일어나! 결승선이 얼마 남지 않았어.”",
+        "토끼는 잠에서 깨어나 거북이에게 고맙다고 말했어요.",
+        "두 친구는 서로 응원하며 결승선을 향해 걸어갔어요."
+      ],
+      "assetId": "S06-B",
+      "nextSceneId": "S07-B"
+    },
+    {
+      "id": "S07-A",
+      "type": "ending",
+      "title": "끝까지 노력한 거북이",
+      "paragraphs": [
+        "거북이는 느렸지만 포기하지 않고 끝까지 노력했어요.",
+        "토끼는 자신의 빠른 발만 믿고 방심했던 일을 돌아보았어요."
+      ],
+      "assetId": "S07-A",
+      "endingKind": "original"
+    },
+    {
+      "id": "S07-B",
+      "type": "ending",
+      "title": "함께 도착한 두 친구",
+      "paragraphs": [
+        "토끼와 거북이는 서로를 응원하며 나란히 결승선에 도착했어요.",
+        "두 친구는 서로를 배려하며 함께 나아가는 기쁨을 알게 되었어요."
+      ],
+      "assetId": "S07-B",
+      "endingKind": "creative"
+    }
+  ]
+}

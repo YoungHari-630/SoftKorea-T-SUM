@@ -1,0 +1,88 @@
+{
+  "stories": [
+    {
+      "id": "rabbit-and-turtle",
+      "title": "토끼와 거북이",
+      "introduction": "숲속 달리기 시합을 따라 읽고, 거북이의 선택으로 이야기를 이어 가요.",
+      "contentStatus": "published",
+      "targetGrades": [
+        1,
+        2,
+        3
+      ],
+      "estimatedMinutes": 8,
+      "storyPath": "rabbit-and-turtle",
+      "originalSource": "전승 우화 《토끼와 거북이》"
+    },
+    {
+      "id": "heungbu-and-nolbu",
+      "title": "흥부와 놀부",
+      "introduction": "새 동화 원고와 질문을 준비하고 있어요.",
+      "contentStatus": "draft",
+      "targetGrades": [
+        1,
+        2,
+        3
+      ],
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "red-bean-porridge-grandmother",
+      "title": "팥죽 할멈과 호랑이",
+      "introduction": "새 동화 원고와 질문을 준비하고 있어요.",
+      "contentStatus": "draft",
+      "targetGrades": [
+        1,
+        2,
+        3
+      ],
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "the-lump-on-the-old-mans-face",
+      "title": "혹부리 영감",
+      "introduction": "새 동화 원고와 질문을 준비하고 있어요.",
+      "contentStatus": "draft",
+      "targetGrades": [
+        1,
+        2,
+        3
+      ],
+      "estimatedMinutes": 8
+    },
+    {
+      "id": "puss-in-boots",
+      "title": "장화 신은 고양이",
+      "introduction": "새 동화 원고와 질문을 준비하고 있어요.",
+      "contentStatus": "draft",
+      "targetGrades": [
+        1,
+        2,
+        3
+      ],
+      "estimatedMinutes": 10
+    },
+    {
+      "id": "alice-in-wonderland",
+      "title": "이상한 나라의 앨리스",
+      "introduction": "새 동화 원고와 질문을 준비하고 있어요.",
+      "contentStatus": "draft",
+      "targetGrades": [
+        2,
+        3
+      ],
+      "estimatedMinutes": 12
+    },
+    {
+      "id": "beauty-and-the-beast",
+      "title": "미녀와 야수",
+      "introduction": "새 동화 원고와 질문을 준비하고 있어요.",
+      "contentStatus": "draft",
+      "targetGrades": [
+        2,
+        3
+      ],
+      "estimatedMinutes": 12
+    }
+  ]
+}

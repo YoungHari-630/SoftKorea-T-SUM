@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="390" viewBox="0 0 640 390">
+  <defs>
+    <linearGradient id="stock" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#edbc84"/></linearGradient>
+    <linearGradient id="flap" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff2d6"/><stop offset="1" stop-color="#f1c890"/></linearGradient>
+    <pattern id="fiber" width="15" height="13" patternUnits="userSpaceOnUse"><path d="M2 9l5-1m3-5l3 1" stroke="#955b36" stroke-opacity=".1" stroke-linecap="round"/></pattern>
+  </defs>
+  <rect x="3" y="3" width="634" height="378" rx="19" fill="#d09760" stroke="#9b623b" stroke-width="3"/>
+  <rect x="5" y="4" width="630" height="367" rx="16" fill="url(#stock)" stroke="#dcad71" stroke-width="2"/>
+  <path d="M9 352l295-207q16-10 31 0l296 207v8q0 8-9 8H17q-8 0-8-8z" fill="#f8d7ac" stroke="#d0a174" stroke-width="2"/>
+  <path d="M8 19q0-14 13-14h598q13 0 13 14v24L342 259q-22 17-43 0L8 43z" fill="#c49568" opacity=".25" transform="translate(0 4)"/>
+  <path d="M6 16Q6 5 20 5h600q14 0 14 11v22L341 251q-21 15-42 0L6 38z" fill="url(#flap)" stroke="#ce9f69" stroke-width="2"/>
+  <path d="M13 15h614M23 33l282 207q15 11 32-1L616 33" fill="none" stroke="#ffeac6" stroke-width="2"/>
+  <rect x="5" y="5" width="630" height="366" rx="16" fill="url(#fiber)"/>
+</svg>

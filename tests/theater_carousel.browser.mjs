@@ -1,0 +1,52 @@
+import assert from 'node:assert/strict'
+import { setTimeout as delay } from 'node:timers/promises'
+
+/** 가상 포스터 네 장에서 마우스와 손가락의 끌기를 각각 확인한다. */
+export async function verifyCarousel({ base, send, evaluate, waitFor, button, click, key, viewport, capture }) {
+  await viewport(1024, 640)
+  await send('Page.navigate', { url: base + '/tests/theater_carousel.fixture.html' })
+  await waitFor('document.querySelector(".poster-exhibit[aria-current=true]")')
+  const selected = (id) => waitFor(`document.querySelector("[data-fixture-selected]").dataset.fixtureSelected === "${id}"`)
+  const unopened = () => evaluate('document.querySelector("[data-fixture-opened]").dataset.fixtureOpened === ""')
+  const pointer = () => evaluate(`(() => {const r = document.querySelector('.poster-exhibit[aria-current=true]').getBoundingClientRect(); return {x:Math.round(r.left+r.width/2),y:Math.round(r.top+r.height/2)}})()`)
+  const mouse = (type, point, down) => send('Input.dispatchMouseEvent', { type, ...point, button: type === 'mouseMoved' ? 'none' : 'left', buttons: down ? 1 : 0, clickCount: 1 })
+
+  let point = await pointer()
+  await mouse('mousePressed', point, true)
+  await mouse('mouseMoved', { x: point.x - 66, y: point.y }, true)
+  await mouse('mouseMoved', { x: point.x - 129, y: point.y + 3 }, true)
+  await mouse('mouseReleased', { x: point.x - 129, y: point.y + 3 }, false)
+  await selected(1)
+  assert(await unopened(), '마우스 끌기가 포스터 선택을 일으키지 않는다.')
+  await delay(640)
+  await capture('carousel-mouse-1024x640', process.env.THEATER_PERFORMANCE_SHOTS)
+
+  point = await pointer()
+  await send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 })
+  await send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [point] })
+  await send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: point.x - 53, y: point.y + 3 }] })
+  await send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: point.x - 112, y: point.y + 4 }] })
+  await send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  await selected(2)
+  assert(await unopened(), '손가락 끌기가 포스터 선택으로 처리되지 않는다.')
+  await delay(640)
+  point = await pointer()
+  assert.equal(await evaluate(`document.elementFromPoint(${point.x}, ${point.y}).closest('button')?.dataset.posterId`), '2')
+  await send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [point] })
+  await delay(65)
+  await send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  await waitFor('document.querySelector("[data-fixture-opened]").dataset.fixtureOpened === "2"')
+  await send('Emulation.setTouchEmulationEnabled', { enabled: false })
+  await click('장화 신은 고양이 · 포스터로')
+  await click('다음 공연')
+  await selected(3)
+  await evaluate(button('팥죽할멈과 호랑이 공연 선택') + '.focus()')
+  await key('keyDown', 'ArrowRight', 'ArrowRight', 39)
+  await key('keyUp', 'ArrowRight', 'ArrowRight', 39)
+  await selected(0)
+  await click('이전 공연')
+  await selected(3)
+  assert(await unopened())
+  console.log('Chrome: 격리된 포스터 네 장, 마우스 드래그·터치 스와이프·터치 선택·키보드·방향 버튼 통과')
+}
+

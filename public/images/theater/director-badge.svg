@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 300" role="img" aria-label="금빛 종이 감독 배지 그림">
+  <defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff1ae"/><stop offset=".55" stop-color="#e7b64c"/><stop offset="1" stop-color="#bd773d"/></linearGradient></defs>
+  <path d="m72 173-23 100q-2 10 9 7l52-31 28 48q6 9 11-2l38-117Z" fill="#c75d69" stroke="#7d394a" stroke-width="7" stroke-linejoin="round"/>
+  <path d="m152 177 37 96q4 10 12 1l34-48 46 23q11 5 9-7l-24-105Z" transform="translate(-29 0)" fill="#8d526f" stroke="#593a5c" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="130" cy="124" r="91" fill="url(#gold)" stroke="#fff0b1" stroke-width="9"/>
+  <circle cx="130" cy="124" r="70" fill="#f8df8b" stroke="#b27642" stroke-width="5"/>
+  <path d="m130 67 16 34 37 5-27 25 7 37-33-18-33 18 7-37-27-25 37-5Z" fill="#fff6d2" stroke="#c68b45" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="82" cy="77" r="6" fill="#fff9dc"/><circle cx="183" cy="88" r="5" fill="#fff9dc"/><circle cx="79" cy="157" r="4" fill="#fff9dc"/>
+</svg>

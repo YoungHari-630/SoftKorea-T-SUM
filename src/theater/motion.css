@@ -1,0 +1,37 @@
+.sk-presence { opacity: 0; visibility: hidden; transition: opacity var(--sk-time-fade) var(--sk-ease), transform var(--sk-time-fade) var(--sk-ease), visibility 0ms var(--sk-time-fade); }
+.sk-presence[data-effect="rise"] { transform: translateY(.9rem); }
+.sk-presence[data-effect="scale"] { transform: scale(.94); }
+.sk-presence[data-visible="true"] { opacity: 1; visibility: visible; transform: none; transition-delay: 0ms; }
+.sk-camera { position: absolute; inset: 0; transform: translate(var(--sk-pan-x), var(--sk-pan-y)) scale(var(--sk-zoom)); transition: transform var(--sk-time-space) var(--sk-ease-stage); }
+.sk-layer { position: absolute; inset: 0; pointer-events: none; transform: translate(var(--sk-layer-x), var(--sk-layer-y)); transition: transform var(--sk-time-space) var(--sk-ease-stage); }
+.sk-layer[data-layer="background"] { z-index: var(--sk-z-background); }
+.sk-layer[data-layer="cast"] { z-index: var(--sk-z-cast); }
+.sk-layer[data-layer="foreground"] { z-index: var(--sk-z-foreground); }
+.sk-layer[data-layer="light"] { z-index: var(--sk-z-light); }
+.sk-layer[data-layer="curtain"] { z-index: var(--sk-z-curtain); }
+.sk-curtain { position: absolute; inset: 0; z-index: var(--sk-z-curtain); pointer-events: none; overflow: hidden; }
+.sk-curtain > * { position: absolute; inset-block: 0; width: 54%; height: 100%; object-fit: fill; transition: transform var(--sk-time-space) var(--sk-ease-stage); }
+.sk-curtain-left { left: 0; transform: translateX(-83%); }
+.sk-curtain-right { right: 0; transform: translateX(83%); }
+.sk-curtain[data-closed="true"] > * { transform: translateX(0); }
+.sk-curtain .sk-image-fallback { background: var(--sk-material-velvet); }
+.sk-curtain-paper { position: absolute; inset: 0; background: repeating-linear-gradient(90deg, #b85a6566 0, #f7b3aa88 9%, #ffe0cc80 13%, transparent 19%), linear-gradient(158deg, var(--sk-coral-light), var(--sk-velvet) 35%, var(--sk-velvet-deep)); border-inline-end: 4px double var(--sk-gold); box-shadow: 4px 1px 10px #9b596446; border-end-end-radius: 8% 14%; }
+.sk-curtain-right .sk-curtain-paper { transform: scaleX(-1); }
+.sk-curtain-paper::after { content: ''; position: absolute; inset: auto .3rem 6% 0; height: .3rem; border-block: 1px solid var(--sk-gold-light); background: var(--sk-gold); }
+.sk-stage-light { position: absolute; inset: 0; z-index: var(--sk-z-light); pointer-events: none; opacity: 0; background: var(--sk-light); transition: opacity var(--sk-time-fade) var(--sk-ease); }
+.sk-stage-light[data-lit="true"] { opacity: .75; }
+.sk-notebook-motion { transform-origin: left center; background: var(--sk-material-leather); padding: var(--sk-space-2); border-radius: var(--sk-radius-2); transition: opacity var(--sk-time-fade) var(--sk-ease), transform var(--sk-time-space) var(--sk-ease-stage); }
+.sk-notebook-motion[data-open="false"] { opacity: .35; transform: perspective(660px) rotateY(-35deg) scale(.94); }
+.sk-page-turn { transform-origin: left center; animation: sk-page-turn var(--sk-time-space) var(--sk-ease-stage) both; }
+.sk-dialogue-motion { animation: sk-dialogue var(--sk-time-fade) var(--sk-ease) both; }
+.sk-stagger { display: flex; flex-wrap: wrap; gap: var(--sk-space-2); }
+.sk-stagger > * { animation: sk-enter var(--sk-time-fade) var(--sk-ease) calc(var(--sk-step) * var(--sk-time-word)) both; }
+.sk-typewriter { font-size: var(--sk-size-dialogue); line-height: var(--sk-leading-reading); word-break: keep-all; overflow-wrap: anywhere; white-space: pre-wrap; }
+.sk-unrevealed { visibility: hidden; }
+.sk-script-word { display: inline; color: inherit; font: inherit; cursor: pointer; padding: 0; min-block-size: var(--sk-touch); background: none; border: 0; text-decoration: underline; text-underline-offset: .18em; text-decoration-color: var(--sk-gold-dark); }
+.sk-script-word:disabled { opacity: 1; cursor: inherit; }
+.sk-swipe { touch-action: pan-y pinch-zoom; }
+@keyframes sk-page-turn { from { transform: perspective(600px) rotateY(-28deg); opacity: .55; } to { transform: none; opacity: 1; } }
+@keyframes sk-dialogue { 0% { transform: translateY(.35rem); } 45% { transform: translateY(-.18rem); } 100% { transform: none; } }
+@keyframes sk-enter { from { transform: translateY(.55rem); opacity: 0; } to { transform: none; opacity: 1; } }
+
